@@ -7,17 +7,17 @@ My engineering focus sits at the nexus of artificial intelligence, IT-OT converg
 Everything I publish open-source is designed with resilience and zero-telemetry in mind. As my personal maxim goes: *"Build it once, use it many times."*
 
 **🔬 Active R&D & Engineering:**
-* **AI for Embedded Systems:** Researching and developing autonomous intelligence for real-world, air-gapped industrial applications. 
-* **Post-Quantum Cryptography (PQC):** Implementing enhanced security architectures for the post-quantum era, showcased in my recent open-source project, [**Ombracrypt**](https://github.com/ABiswasDev/Ombracrypt).
-* **Synthetic Personal Intelligence (SPI):** Developing [**CloneMe Core**](https://www.linkedin.com/pulse/future-author-intelligence-cloneme-core-26-abhishek-b-wpncf), a hybrid language model engineered to replicate an author’s distinct thinking patterns, writing tone, and domain intelligence in low-infrastructure, offline environments.
-* **ICS/SCADA Security:** Bridging the gap between legacy hardware and AI-driven solutions using critical infrastructure standards like NERC CIP, NIST CSF, and IEC 62443.
+- **AI for Embedded Systems:** Researching and developing autonomous intelligence for real-world, air-gapped industrial applications. 
+- **Post-Quantum Cryptography (PQC):** Implementing enhanced security architectures for the post-quantum era, showcased in my recent open-source project, [**Ombracrypt**](https://github.com/ABiswasDev/Ombracrypt).
+- **Synthetic Personal Intelligence (SPI):** Developing [**CloneMe Core**](https://www.linkedin.com/pulse/future-author-intelligence-cloneme-core-26-abhishek-b-wpncf), a hybrid language model engineered to replicate an author’s distinct thinking patterns, writing tone, and domain intelligence in low-infrastructure, offline environments.
+- **ICS/SCADA Security:** Bridging the gap between legacy hardware and AI-driven solutions using critical infrastructure standards like NERC CIP, NIST CSF, and IEC 62443.
 
 ### 👤 Beyond the Code:
 
-* I am an **ex-founder and active angel investor**, currently serving as Head of AI, Digital Security, and Innovations, with over 10 years of experience driving digital products from R&D to Go-To-Market.
-* I am the Founder & Editor-in-Chief of **IInventors Cove**, a platform dedicated to recognizing and amplifying global innovators and researchers.
-* My daily engineering focus revolves around closing the gap between rapid AI innovation and rigorous security standards.
-* Outside of enterprise architecture, I collaborate with global NGOs to empower underprivileged technology communities.
+- I am an **ex-founder and active angel investor**, currently serving as Head of AI, Digital Security, and Innovations, with over 10 years of experience driving digital products from R&D to Go-To-Market.
+- I am the Founder & Editor-in-Chief of **IInventors Cove**, a platform dedicated to recognizing and amplifying global innovators and researchers.
+- My daily engineering focus revolves around closing the gap between rapid AI innovation and rigorous security standards.
+- Outside of enterprise architecture, I collaborate with global NGOs to empower underprivileged technology communities.
 
 If you are exploring Gen AI solutions, post-quantum architectures, physical threat modeling, or IT-OT AI deployments, feel free to reach out. 
 
@@ -35,7 +35,20 @@ Or just pick a repository, pull down the code, and see how the architecture tick
 
 <br>
 
+### Upstream Open-Source Contributions
+
+Merged pull requests to external open-source ecosystems (separate from Ombraveil production software):
+
+| Project | Description | Merged PRs |
+| :--- | :--- | :--- |
+| [**`kornia/kornia-rs`**](https://github.com/kornia/kornia-rs) | Low-level 3D computer vision library in Rust | [`#1784`](https://github.com/kornia/kornia-rs/pull/1784) (3D camera projection, PnP pose & pointcloud filter examples) |
+| [**`tauri-apps/tauri`**](https://github.com/tauri-apps/tauri) | Framework for smaller, faster, and more secure desktop and mobile apps with a web frontend | [`#16771`](https://github.com/tauri-apps/tauri/pull/16771) · [`#16774`](https://github.com/tauri-apps/tauri/pull/16774) · [`#16780`](https://github.com/tauri-apps/tauri/pull/16780) (YAML issue form, license normalization & CLI cleanup) |
+| [**`maplibre/martin`**](https://github.com/maplibre/martin) | PostGIS, MBTiles, and PMTiles tile server, tile generation, and mbtiles tooling in Rust | [`#4201`](https://github.com/maplibre/martin/pull/4201) · [`#4202`](https://github.com/maplibre/martin/pull/4202) (slice fuzzing & COG tile integration tests) |
+| [**`tracel-ai/burn`**](https://github.com/tracel-ai/burn) | Next-generation tensor library and deep learning framework in Rust | [`#6815`](https://github.com/tracel-ai/burn/pull/6815) · [`#6829`](https://github.com/tracel-ai/burn/pull/6829) (autodiff gradient tests for PReLU & bilinear interpolate) |
+
+<br>
+
 📫 **Connect with me:**
-* [LinkedIn](https://www.linkedin.com/in/abby33459/)
-* [Substack](https://abhishekbiswasaaaaaaaaaaaaa.substack.com/)
-* [Medium](https://medium.com/@abhishekbiswas33459/)
+- [LinkedIn](https://www.linkedin.com/in/abby33459/)
+- [Substack](https://abhishekbiswasaaaaaaaaaaaaa.substack.com/)
+- [Medium](https://medium.com/@abhishekbiswas33459/)
