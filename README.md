@@ -35,16 +35,25 @@ Or just pick a repository, pull down the code, and see how the architecture tick
 
 <br>
 
+### Ombraveil Products
+
+| Product | Description |
+| :--- | :--- |
+| [**Ombracrypt**](https://github.com/ABiswasDev/Ombracrypt) | Local-first, zero-escrow post-quantum file encryption vault in Rust (Desktop GUI & CLI). |
+| [**Ombracrux**](https://github.com/ABiswasDev/Ombracrux) | Offline, passwordless Shamir threshold archive engine splitting folders into T-of-N shares (Desktop GUI & CLI). |
+
+<br>
+
 ### Upstream Open-Source Contributions
 
 Merged pull requests to external open-source ecosystems (separate from Ombraveil production software):
 
 | Project | Description | Merged PRs |
 | :--- | :--- | :--- |
-| [**`kornia/kornia-rs`**](https://github.com/kornia/kornia-rs) | Low-level 3D computer vision library in Rust | [`#1784`](https://github.com/kornia/kornia-rs/pull/1784) (3D camera projection, PnP pose & pointcloud filter examples) |
-| [**`tauri-apps/tauri`**](https://github.com/tauri-apps/tauri) | Framework for smaller, faster, and more secure desktop and mobile apps with a web frontend | [`#16771`](https://github.com/tauri-apps/tauri/pull/16771) · [`#16774`](https://github.com/tauri-apps/tauri/pull/16774) · [`#16780`](https://github.com/tauri-apps/tauri/pull/16780) (YAML issue form, license normalization & CLI cleanup) |
-| [**`maplibre/martin`**](https://github.com/maplibre/martin) | PostGIS, MBTiles, and PMTiles tile server, tile generation, and mbtiles tooling in Rust | [`#4201`](https://github.com/maplibre/martin/pull/4201) · [`#4202`](https://github.com/maplibre/martin/pull/4202) (slice fuzzing & COG tile integration tests) |
-| [**`tracel-ai/burn`**](https://github.com/tracel-ai/burn) | Next-generation tensor library and deep learning framework in Rust | [`#6815`](https://github.com/tracel-ai/burn/pull/6815) · [`#6829`](https://github.com/tracel-ai/burn/pull/6829) (autodiff gradient tests for PReLU & bilinear interpolate) |
+| [**`kornia/kornia-rs`**](https://github.com/kornia/kornia-rs) | Low-level 3D computer vision library in Rust | [`#1784`](https://github.com/kornia/kornia-rs/pull/1784) |
+| [**`tauri-apps/tauri`**](https://github.com/tauri-apps/tauri) | Framework for smaller, faster, and more secure desktop and mobile apps with a web frontend | [`#16771`](https://github.com/tauri-apps/tauri/pull/16771) · [`#16774`](https://github.com/tauri-apps/tauri/pull/16774) · [`#16780`](https://github.com/tauri-apps/tauri/pull/16780) |
+| [**`maplibre/martin`**](https://github.com/maplibre/martin) | PostGIS, MBTiles, and PMTiles tile server, tile generation, and mbtiles tooling in Rust | [`#4201`](https://github.com/maplibre/martin/pull/4201) · [`#4202`](https://github.com/maplibre/martin/pull/4202) |
+| [**`tracel-ai/burn`**](https://github.com/tracel-ai/burn) | Next-generation tensor library and deep learning framework in Rust | [`#6815`](https://github.com/tracel-ai/burn/pull/6815) · [`#6829`](https://github.com/tracel-ai/burn/pull/6829) |
 
 <br>
 
